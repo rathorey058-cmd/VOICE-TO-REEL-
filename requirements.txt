@@ -1,0 +1,8 @@
+# Core utilities for recording & cleaning voice samples
+sounddevice>=0.4.6
+scipy>=1.11.0
+numpy>=1.24.0
+
+# Optional local voice cloning engines (install only if running locally instead of Google Colab):
+# pip install f5-tts
+# pip install TTS

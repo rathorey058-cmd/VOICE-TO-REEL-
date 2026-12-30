@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+samples/*.wav
+samples/*.mp3
+samples/*.m4a
+output/*.wav
+output/*.mp3
+output/*.mp4
+*.zip
